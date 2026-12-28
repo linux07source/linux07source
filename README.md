@@ -15,7 +15,7 @@ Non mi limito a far funzionare le cose; mi assicuro che funzionino nel modo migl
 ### 📬 Contatti e Collaborazioni
 Sono sempre interessato a confrontarmi con altri sviluppatori o a valutare opportunità di collaborazione all'interno di team piccoli e dinamici che condividono un approccio concreto allo sviluppo.
 
-*   **Gmail:*vre2407@gmail.com*
+*   **Gmail:*vre2407@gmail.com***
 
 ---
 *"Il valore di un dev si misura dal codice che scrive, non dal titolo che possiede."*
